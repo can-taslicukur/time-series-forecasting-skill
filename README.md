@@ -50,7 +50,7 @@ A method guide maps common situations to starting models:
 ## Structure
 
 ```
-.agents/skill/time-series-forecaster/
+.agents/skills/time-series-forecaster/
 ├── SKILL.md                         # Workflow, data prep, testing, CV, metrics, pitfalls
 └── references/
     └── forecasting-methods.md       # How to specify, fit, forecast, and diagnose each model family
@@ -64,10 +64,10 @@ Copy the `time-series-forecaster` folder into your agent's skills directory. For
 
 ```bash
 # Available in all projects
-cp -r .agents/skill/time-series-forecaster ~/.claude/skills/
+cp -r .agents/skills/time-series-forecaster ~/.claude/skills/
 
 # Or only in one project
-cp -r .agents/skill/time-series-forecaster /path/to/project/.claude/skills/
+cp -r .agents/skills/time-series-forecaster /path/to/project/.claude/skills/
 ```
 
 For other agents, place it wherever that tool discovers skills.
